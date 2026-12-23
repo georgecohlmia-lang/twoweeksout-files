@@ -4,6 +4,21 @@
   "assets": {
     "directory": "./worksheets",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "main": "portal/worker.mjs",
+  "keep_vars": true,
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "bold-block-4f89.cloudflareaccess.com",
+    "ACCESS_AUD": "431f92625f51042c0ce575d8390000b86d5bf46abd9f0c3af06e77b36e310c0c"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "two-weeks-out-worksheets-db",
+      "database_id": "de397ee1-8d2e-471a-a9a9-4b208727ac7a"
+    }
+  ]
 }
