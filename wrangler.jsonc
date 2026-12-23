@@ -6,9 +6,9 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
     "binding": "ASSETS",
-    "run_worker_first": false
+    "run_worker_first": true
   },
-  "main": "portal/bootstrap.mjs",
+  "main": "portal/worker.mjs",
   "keep_vars": true,
   "vars": {
     "ACCESS_TEAM_DOMAIN": "bold-block-4f89.cloudflareaccess.com",
